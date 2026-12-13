@@ -59,7 +59,7 @@
 //! | `QOI_OP_RGBA`  | `11111111` (`0xff`)         | 4 raw R/G/B/A bytes |
 //! | `QOI_OP_INDEX` | top-2 `00`, low-6 = index   | (none)       |
 //! | `QOI_OP_DIFF`  | top-2 `01`, low-6 = packed deltas | (none)  |
-//! | `QOI_OP_LUMA`  | top-2 `10`, low-6 = `dg+32` | 1 byte: `(dr-dg+8) << 4 | (db-dg+8)` |
+//! | `QOI_OP_LUMA`  | top-2 `10`, low-6 = `dg+32` | 1 byte: `(dr-dg+8) << 4 \| (db-dg+8)` |
 //! | `QOI_OP_RUN`   | top-2 `11`, low-6 = `(run-1)`, `run` ∈ 1..=62 | (none) |
 //!
 //! Note tags `0xfe` / `0xff` (8-bit) shadow the 2-bit `11` RUN values
