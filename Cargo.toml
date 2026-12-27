@@ -22,7 +22,7 @@ categories = ["multimedia::encoding", "multimedia::images"]
 # `parse_qoi` / `encode_qoi` API plus crate-local `QoiImage` /
 # `QoiError` / `QoiChannels` / `QoiColorspace` types and never
 # references `oxideav-core`.
-oxideav-core = { version = "0.1", optional = true }
+oxideav-core = { version = "0.3", optional = true }
 
 [features]
 default = ["registry"]
